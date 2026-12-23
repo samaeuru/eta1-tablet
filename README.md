@@ -1,6 +1,6 @@
 # ETA 1 – SAMAE Urussanga (tablet)
 
-Aplicativo de tablet da ETA 1 (versão 1.0.3, ficha REV18). Endereço para instalar no tablet: https://samaeuru.github.io/eta1-tablet/
+Aplicativo de tablet da ETA 1 (versão 1.0.6, ficha REV20). Endereço para instalar no tablet: https://samaeuru.github.io/eta1-tablet/
 
 Versão para o computador da ETA: https://samaeuru.github.io/eta1-pc/
 
